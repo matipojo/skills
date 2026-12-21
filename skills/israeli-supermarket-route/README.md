@@ -1,11 +1,11 @@
 # israeli-supermarket-route
 
-שולחים לסוכן רשימת קניות, ומקבלים אותה מסודרת לפי המסלול בסופר שלכם, עם תיבות סימון.
+Send your agent a shopping list and get it back sorted by the walking order of your supermarket branch in Israel, with tickable checkboxes.
 
-- הסניף כבר במפה? הרשימה מסודרת לפי המסלול שם, בלי לתאר כלום.
-- סניף חדש? מתארים אותו במשפט אחד, למשל "בכניסה ירקות, אחר כך חלב, ובסוף קפואים", ומקבלים שורה לשיתוף. כך מי שקונה שם אחריכם יקבל את המסלול מוכן.
+- **Branch already mapped?** The list follows that branch's route, with nothing to describe.
+- **New branch?** Describe it in one sentence, for example "produce at the entrance, then dairy, frozen at the end", and get a share line, so the next shopper there gets the route ready.
 
-המפה המשותפת של הסניפים: [stores.md](https://gist.github.com/matipojo/29ff6f9952fe33c70531cb5ca2b8e8c7)
+**The skill itself is in Hebrew**, since it talks to Israeli shoppers. The shared map of branches is in [data/stores.md](data/stores.md).
 
 ```
 npx skills add matipojo/skills --skill israeli-supermarket-route
